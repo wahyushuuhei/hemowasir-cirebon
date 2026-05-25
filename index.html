@@ -1,0 +1,2063 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemowasir Cirebon — Laser Hemorrhoidoplasty | Sembuh 2 Hari Tanpa Sayatan</title>
+  <meta name="description" content="Atasi wasir secara tuntas dengan teknologi Laser Hemorrhoidoplasty. Prosedur 15 menit, tanpa sayatan, sembuh aktif 2 hari. Ditangani dr. Wahyu Sp.B FICS FISCP di Cirebon." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===========================
+       CSS VARIABLES & RESET
+    =========================== */
+    :root {
+      --primary: #0b7a6e;
+      --primary-dark: #075f55;
+      --primary-light: #e6f5f3;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --danger: #ef4444;
+      --text-dark: #111827;
+      --text-mid: #374151;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --white: #ffffff;
+      --bg-soft: #f9fafb;
+      --radius: 12px;
+      --radius-lg: 20px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+      --shadow-lg: 0 12px 48px rgba(0,0,0,0.12);
+      --transition: 0.25s ease;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { text-decoration: none; color: inherit; }
+
+    section { padding: 80px 0; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ===========================
+       BUTTONS
+    =========================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      transition: all var(--transition);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0b7a6e, #0ea08f);
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(11,122,110,0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(11,122,110,0.45);
+    }
+
+    .btn-wa {
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+    }
+    .btn-wa:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(37,211,102,0.45);
+    }
+
+    .btn-lg {
+      padding: 20px 44px;
+      font-size: 18px;
+    }
+
+    .btn-full { width: 100%; }
+
+    /* ===========================
+       STICKY HEADER
+    =========================== */
+    #header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+      transition: box-shadow var(--transition);
+    }
+    #header.scrolled { box-shadow: var(--shadow); }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-icon {
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg, var(--primary), #0ea08f);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .logo-icon svg { width: 22px; height: 22px; fill: white; }
+    .logo-text { font-size: 17px; font-weight: 800; color: var(--primary); line-height: 1.1; }
+    .logo-sub { font-size: 11px; font-weight: 500; color: var(--text-muted); }
+
+    .header-cta { display: flex; align-items: center; gap: 12px; }
+    .header-cta .btn { padding: 10px 22px; font-size: 14px; }
+
+    @media (max-width: 600px) {
+      .logo-sub { display: none; }
+      .header-cta .btn-outline { display: none; }
+    }
+
+    /* ===========================
+       HERO SECTION
+    =========================== */
+    #hero {
+      margin-top: 72px;
+      background: linear-gradient(160deg, #f0faf9 0%, #e6f5f3 50%, #f9fafb 100%);
+      padding: 80px 0 60px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(11,122,110,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      border: 1px solid rgba(11,122,110,0.2);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(11,122,110,0.1);
+    }
+    .hero-badge span { width: 8px; height: 8px; background: var(--primary); border-radius: 50%; animation: pulse 2s infinite; }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
+    }
+
+    .hero-title {
+      font-size: clamp(28px, 4vw, 46px);
+      font-weight: 900;
+      line-height: 1.15;
+      color: var(--text-dark);
+      margin-bottom: 20px;
+    }
+    .hero-title .highlight {
+      color: var(--primary);
+      position: relative;
+    }
+    .hero-title .highlight::after {
+      content: '';
+      position: absolute;
+      bottom: 2px; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), #0ea08f);
+      border-radius: 2px;
+      opacity: 0.3;
+    }
+
+    .hero-subtitle {
+      font-size: 17px;
+      color: var(--text-mid);
+      margin-bottom: 32px;
+      line-height: 1.7;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+    .stat-item { text-align: center; }
+    .stat-num {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1;
+    }
+    .stat-label { font-size: 12px; color: var(--text-muted); font-weight: 500; margin-top: 2px; }
+
+    .hero-cta { display: flex; flex-direction: column; gap: 12px; }
+    .cta-note { font-size: 13px; color: var(--text-muted); text-align: center; }
+
+    /* Hero Visual */
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .hero-card-badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 18px;
+      border-radius: 50px;
+      white-space: nowrap;
+    }
+
+    .benefits-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+    .benefits-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--text-mid);
+      font-weight: 500;
+    }
+    .benefits-list li .check {
+      width: 22px; height: 22px;
+      background: var(--primary-light);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .benefits-list li .check svg { width: 12px; height: 12px; stroke: var(--primary); fill: none; stroke-width: 3; }
+
+    .price-teaser {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .price-old { font-size: 13px; color: var(--text-muted); text-decoration: line-through; }
+    .price-new { font-size: 24px; font-weight: 900; color: var(--primary); }
+    .price-disc {
+      background: #fef3c7;
+      color: var(--accent-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 50px;
+    }
+
+    .floating-badge {
+      position: absolute;
+      background: white;
+      border-radius: var(--radius);
+      padding: 10px 14px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .floating-badge-1 { bottom: -20px; left: -20px; }
+    .floating-badge-2 { top: 60px; right: -20px; }
+    .fb-icon { font-size: 20px; }
+
+    @media (max-width: 768px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .floating-badge-1, .floating-badge-2 { display: none; }
+    }
+
+    /* ===========================
+       SOCIAL PROOF BAR
+    =========================== */
+    #proof-bar {
+      background: var(--primary);
+      padding: 18px 0;
+    }
+    .proof-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .proof-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .proof-item svg { width: 20px; height: 20px; flex-shrink: 0; }
+    .proof-divider {
+      width: 1px;
+      height: 24px;
+      background: rgba(255,255,255,0.3);
+    }
+    @media (max-width: 600px) {
+      .proof-bar-inner { gap: 16px; }
+      .proof-divider { display: none; }
+    }
+
+    /* ===========================
+       PROBLEM SECTION
+    =========================== */
+    #problem {
+      background: var(--bg-soft);
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: clamp(24px, 3.5vw, 38px);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+    }
+
+    .section-subtitle {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    .section-header { text-align: center; margin-bottom: 56px; }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .pain-card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      border: 1px solid var(--border);
+      transition: all var(--transition);
+    }
+    .pain-card:hover { border-color: rgba(11,122,110,0.3); transform: translateY(-4px); box-shadow: var(--shadow); }
+    .pain-emoji { font-size: 32px; margin-bottom: 14px; }
+    .pain-title { font-size: 16px; font-weight: 700; color: var(--text-dark); margin-bottom: 8px; }
+    .pain-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+    .problem-cta {
+      margin-top: 48px;
+      text-align: center;
+      padding: 36px;
+      background: white;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(11,122,110,0.15);
+    }
+    .problem-cta p {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+    }
+    .problem-cta span {
+      color: var(--primary);
+      font-size: 24px;
+      font-weight: 900;
+    }
+
+    /* ===========================
+       SOLUTION / LASER SECTION
+    =========================== */
+    #solution {
+      background: white;
+    }
+
+    .solution-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .vs-comparison {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .vs-item {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .vs-bad, .vs-good {
+      padding: 12px 16px;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+    .vs-bad { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+    .vs-good { background: var(--primary-light); color: var(--primary-dark); border: 1px solid rgba(11,122,110,0.2); }
+    .vs-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .vs-header {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+    .vs-header span {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+    .vs-header span:first-child { color: #dc2626; }
+    .vs-header span:last-child { color: var(--primary); }
+
+    .solution-info { display: flex; flex-direction: column; gap: 16px; }
+    .solution-point {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .sp-icon {
+      width: 48px; height: 48px;
+      background: var(--primary-light);
+      border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      font-size: 22px;
+    }
+    .sp-title { font-size: 15px; font-weight: 700; color: var(--text-dark); margin-bottom: 4px; }
+    .sp-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+    @media (max-width: 768px) {
+      .solution-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    /* ===========================
+       HOW IT WORKS
+    =========================== */
+    #how-it-works { background: var(--bg-soft); }
+
+    .steps-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .step-item {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 24px;
+      position: relative;
+    }
+    .step-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      left: 31px;
+      top: 64px;
+      bottom: -20px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--primary), rgba(11,122,110,0.1));
+    }
+
+    .step-number {
+      width: 64px; height: 64px;
+      background: linear-gradient(135deg, var(--primary), #0ea08f);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 900;
+      color: white;
+      flex-shrink: 0;
+      box-shadow: 0 4px 16px rgba(11,122,110,0.25);
+      position: relative;
+      z-index: 1;
+    }
+
+    .step-content {
+      padding: 16px 0 40px;
+    }
+    .step-title { font-size: 18px; font-weight: 800; color: var(--text-dark); margin-bottom: 8px; }
+    .step-desc { font-size: 15px; color: var(--text-muted); line-height: 1.6; }
+    .step-tag {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 50px;
+    }
+
+    /* ===========================
+       DOCTOR SECTION
+    =========================== */
+    #doctor {
+      background: white;
+    }
+
+    .doctor-card {
+      background: linear-gradient(135deg, #f0faf9 0%, #e6f5f3 100%);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 48px;
+      align-items: center;
+      border: 1px solid rgba(11,122,110,0.15);
+    }
+
+    .doctor-avatar {
+      width: 180px; height: 180px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), #0ea08f);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 72px;
+      box-shadow: 0 8px 32px rgba(11,122,110,0.25);
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    .doctor-name { font-size: 26px; font-weight: 900; color: var(--primary-dark); margin-bottom: 4px; }
+    .doctor-title { font-size: 15px; color: var(--text-muted); font-weight: 500; margin-bottom: 24px; }
+
+    .credentials {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .cred-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--text-mid);
+      font-weight: 500;
+    }
+    .cred-icon {
+      width: 32px; height: 32px;
+      background: white;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      flex-shrink: 0;
+    }
+
+    .instagram-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: all var(--transition);
+    }
+    .instagram-link:hover { opacity: 0.9; transform: translateY(-2px); }
+
+    @media (max-width: 768px) {
+      .doctor-card { grid-template-columns: 1fr; text-align: center; padding: 32px 24px; }
+      .credentials { align-items: center; }
+    }
+
+    /* ===========================
+       TESTIMONIALS
+    =========================== */
+    #testimonials { background: var(--bg-soft); }
+
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .testi-card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      border: 1px solid var(--border);
+      transition: all var(--transition);
+      position: relative;
+    }
+    .testi-card:hover { box-shadow: var(--shadow); transform: translateY(-4px); }
+
+    .testi-quote {
+      font-size: 36px;
+      color: var(--primary);
+      line-height: 1;
+      margin-bottom: 12px;
+      opacity: 0.3;
+    }
+    .testi-text {
+      font-size: 15px;
+      color: var(--text-mid);
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .testi-avatar {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      color: white;
+      flex-shrink: 0;
+    }
+    .testi-name { font-size: 14px; font-weight: 700; color: var(--text-dark); }
+    .testi-condition { font-size: 12px; color: var(--text-muted); }
+    .testi-stars { color: #f59e0b; font-size: 13px; margin-top: 2px; }
+
+    .testi-video-note {
+      margin-top: 32px;
+      text-align: center;
+      padding: 24px;
+      background: white;
+      border-radius: var(--radius);
+      border: 1px dashed rgba(11,122,110,0.3);
+    }
+    .testi-video-note p { font-size: 15px; color: var(--text-muted); margin-bottom: 12px; }
+    .testi-video-note strong { color: var(--text-dark); }
+
+    /* ===========================
+       PRICING SECTION
+    =========================== */
+    #pricing {
+      background: white;
+    }
+
+    .pricing-wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .pricing-card {
+      background: linear-gradient(160deg, #f0faf9, #e6f5f3);
+      border: 2px solid var(--primary);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .pricing-card::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 200px; height: 200px;
+      background: radial-gradient(circle, rgba(11,122,110,0.1), transparent);
+      pointer-events: none;
+    }
+
+    .pricing-popular {
+      position: absolute;
+      top: 0; left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 24px;
+      border-radius: 0 0 16px 16px;
+      letter-spacing: 0.5px;
+    }
+
+    .pkg-name { font-size: 13px; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; margin-top: 20px; }
+    .pkg-title { font-size: 26px; font-weight: 900; color: var(--text-dark); margin-bottom: 8px; }
+
+    .price-area { margin: 28px 0; }
+    .price-cross { font-size: 17px; color: var(--text-muted); text-decoration: line-through; }
+    .price-main { font-size: 52px; font-weight: 900; color: var(--primary); line-height: 1; margin: 6px 0; }
+    .price-main sup { font-size: 22px; vertical-align: super; }
+    .price-save {
+      display: inline-block;
+      background: #dcfce7;
+      color: #16a34a;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-top: 6px;
+    }
+
+    .pkg-includes {
+      text-align: left;
+      margin: 28px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pkg-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--text-mid);
+      font-weight: 500;
+    }
+    .pkg-item .tick {
+      width: 24px; height: 24px;
+      background: var(--primary);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .pkg-item .tick svg { width: 13px; height: 13px; stroke: white; fill: none; stroke-width: 3; }
+
+    .pkg-guarantee {
+      margin-top: 28px;
+      padding: 16px;
+      background: white;
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border: 1px solid rgba(11,122,110,0.15);
+    }
+    .guarantee-icon { font-size: 28px; flex-shrink: 0; }
+    .guarantee-text { text-align: left; }
+    .guarantee-text strong { font-size: 14px; color: var(--text-dark); display: block; }
+    .guarantee-text span { font-size: 13px; color: var(--text-muted); }
+
+    .urgency-note {
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--danger);
+      font-weight: 600;
+    }
+    .urgency-note span { font-weight: 800; }
+
+    /* ===========================
+       FAQ SECTION
+    =========================== */
+    #faq { background: var(--bg-soft); }
+
+    .faq-list { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+
+    .faq-item {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: all var(--transition);
+    }
+    .faq-item.open { border-color: rgba(11,122,110,0.3); box-shadow: 0 2px 12px rgba(11,122,110,0.08); }
+
+    .faq-question {
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+      user-select: none;
+    }
+    .faq-question:hover { background: var(--bg-soft); }
+    .faq-icon {
+      width: 28px; height: 28px;
+      background: var(--primary-light);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+    .faq-icon svg { width: 14px; height: 14px; stroke: var(--primary); fill: none; stroke-width: 3; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--primary); }
+    .faq-item.open .faq-icon svg { stroke: white; }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+    .faq-answer-inner {
+      padding: 0 24px 20px;
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+
+    /* ===========================
+       LOCATIONS SECTION
+    =========================== */
+    #locations { background: white; }
+
+    .locations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .location-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: all var(--transition);
+    }
+    .location-card:hover { border-color: rgba(11,122,110,0.3); box-shadow: var(--shadow); transform: translateY(-2px); }
+
+    .loc-icon { font-size: 32px; margin-bottom: 14px; }
+    .loc-name { font-size: 16px; font-weight: 800; color: var(--text-dark); margin-bottom: 6px; }
+    .loc-address { font-size: 14px; color: var(--text-muted); line-height: 1.5; margin-bottom: 14px; }
+    .loc-contact { font-size: 13px; color: var(--primary); font-weight: 600; display: flex; flex-direction: column; gap: 4px; }
+    .loc-ig {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #833ab4;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+
+    /* ===========================
+       FINAL CTA SECTION
+    =========================== */
+    #final-cta {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, #0b7a6e 50%, #0ea08f 100%);
+      padding: 100px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    #final-cta::before {
+      content: '';
+      position: absolute;
+      top: -50%; left: -50%;
+      width: 200%; height: 200%;
+      background: radial-gradient(circle at 30% 50%, rgba(255,255,255,0.05), transparent 50%),
+                  radial-gradient(circle at 70% 50%, rgba(255,255,255,0.05), transparent 50%);
+      pointer-events: none;
+    }
+
+    .final-cta-title {
+      font-size: clamp(26px, 4vw, 44px);
+      font-weight: 900;
+      color: white;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .final-cta-sub {
+      font-size: 17px;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 40px;
+      max-width: 560px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.7;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-white {
+      background: white;
+      color: var(--primary-dark);
+    }
+    .btn-white:hover { background: #f0faf9; transform: translateY(-2px); }
+
+    .cta-trust {
+      margin-top: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.8);
+      font-weight: 500;
+    }
+    .trust-icon { font-size: 16px; }
+
+    .contacts-bar {
+      margin-top: 48px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .contact-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.12);
+      color: white;
+      padding: 10px 18px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: all var(--transition);
+    }
+    .contact-chip:hover { background: rgba(255,255,255,0.2); }
+
+    /* ===========================
+       FOOTER
+    =========================== */
+    footer {
+      background: var(--text-dark);
+      color: rgba(255,255,255,0.7);
+      padding: 32px 0;
+      text-align: center;
+      font-size: 13px;
+    }
+    footer strong { color: white; }
+    footer a { color: rgba(255,255,255,0.7); }
+    footer a:hover { color: white; }
+
+    /* ===========================
+       STICKY WA BUTTON
+    =========================== */
+    .wa-sticky {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #25d366;
+      color: white;
+      padding: 14px 20px;
+      border-radius: 50px;
+      font-size: 15px;
+      font-weight: 700;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.4);
+      transition: all var(--transition);
+      animation: floatIn 0.6s 1s both;
+    }
+    .wa-sticky:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(37,211,102,0.5); }
+    .wa-sticky svg { width: 22px; height: 22px; fill: white; flex-shrink: 0; }
+
+    @keyframes floatIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 480px) {
+      .wa-sticky span { display: none; }
+      .wa-sticky { padding: 16px; border-radius: 50%; }
+    }
+
+    /* ===========================
+       ANIMATIONS
+    =========================== */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===========================
+       BEFORE / AFTER GALLERY
+    =========================== */
+    #before-after { background: var(--bg-soft); }
+
+    .ba-disclaimer {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: var(--radius);
+      padding: 18px 24px;
+      font-size: 14px;
+      color: #92400e;
+      line-height: 1.5;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .ba-disclaimer-icon { font-size: 22px; flex-shrink: 0; }
+    .ba-disclaimer span { flex: 1; min-width: 200px; }
+
+    .ba-reveal-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+    .ba-reveal-btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
+
+    .ba-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+      margin-bottom: 32px;
+    }
+
+    .ba-card {
+      background: white;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      transition: all var(--transition);
+    }
+    .ba-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+
+    .ba-labels {
+      display: flex;
+      padding: 12px 16px;
+      gap: 10px;
+      background: white;
+      border-bottom: 1px solid var(--border);
+    }
+    .ba-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 4px 12px;
+      border-radius: 50px;
+    }
+    .ba-tag.before { background: #fef2f2; color: #dc2626; }
+    .ba-tag.after  { background: #dcfce7; color: #16a34a; }
+
+    .ba-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .ba-caption {
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      font-style: italic;
+    }
+
+    .ba-footer {
+      text-align: center;
+      padding: 32px;
+      background: white;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(11,122,110,0.15);
+    }
+    .ba-footer p { font-size: 15px; color: var(--text-mid); font-weight: 600; }
+
+    /* ===========================
+       UTILITIES
+    =========================== */
+    .text-center { text-align: center; }
+    .mt-8 { margin-top: 8px; }
+    .mt-16 { margin-top: 16px; }
+    .mt-24 { margin-top: 24px; }
+    .mt-40 { margin-top: 40px; }
+
+    @media (max-width: 768px) {
+      section { padding: 60px 0; }
+      .pricing-card { padding: 36px 24px; }
+      .doctor-card { padding: 32px 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== STICKY HEADER ===== -->
+  <header id="header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+          </div>
+          <div>
+            <div class="logo-text">Hemowasir Cirebon</div>
+            <div class="logo-sub">Laser Hemorrhoidoplasty</div>
+          </div>
+        </div>
+        <div class="header-cta">
+          <a href="https://wa.me/6282240230168?text=Halo%20dok%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20Laser%20Hemorrhoidoplasty"
+             class="btn btn-wa" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:white;flex-shrink:0">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Konsultasi Gratis
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Left: Copy -->
+        <div>
+          <div class="hero-badge">
+            <span></span>
+            Teknologi Laser Terkini di Cirebon
+          </div>
+          <h1 class="hero-title">
+            Bebas Wasir
+            <span class="highlight">Tanpa Sayatan</span>,<br>
+            Sembuh Aktif <span class="highlight">2 Hari</span>
+          </h1>
+          <p class="hero-subtitle">
+            Prosedur <strong>hanya 15 menit</strong>. Ditangani langsung oleh
+            <strong>dr. Wahyu Sp.B FICS FISCP</strong> — Spesialis Bedah Tersertifikasi
+            Internasional ISCP. Minim nyeri, tanpa rawat inap panjang, cepat kembali beraktivitas.
+          </p>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">100+</div>
+              <div class="stat-label">Pasien Sembuh</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">15'</div>
+              <div class="stat-label">Durasi Prosedur</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">2 Hr</div>
+              <div class="stat-label">Sembuh Aktif</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">⭐ 5.0</div>
+              <div class="stat-label">Rating Google</div>
+            </div>
+          </div>
+          <div class="hero-cta">
+            <a href="https://wa.me/6282240230168?text=Halo%20dok%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20Laser%20Hemorrhoidoplasty"
+               class="btn btn-wa btn-lg" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" style="width:22px;height:22px;fill:white;flex-shrink:0">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Konsultasi Gratis — Chat Sekarang
+            </a>
+            <p class="cta-note">💬 Balas cepat · Gratis · Tanpa komitmen</p>
+          </div>
+        </div>
+
+        <!-- Right: Card -->
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-badge">🔥 Promo Terbatas</div>
+            <ul class="benefits-list" style="margin-top:12px">
+              <li>
+                <span class="check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+                Prosedur laser hanya <strong>15 menit</strong>
+              </li>
+              <li>
+                <span class="check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+                Tanpa sayatan, tanpa jahitan
+              </li>
+              <li>
+                <span class="check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+                Bisa pulang hari yang sama (Grade I–II)
+              </li>
+              <li>
+                <span class="check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+                Sembuh aktif dalam <strong>2 hari</strong>
+              </li>
+              <li>
+                <span class="check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+                Termasuk konsultasi + ebook + follow-up
+              </li>
+              <li>
+                <span class="check"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3"/></svg></span>
+                Ditangani dokter spesialis bersertifikat internasional
+              </li>
+            </ul>
+            <div class="price-teaser">
+              <div>
+                <div class="price-old">Normal Rp 9.000.000–10.000.000</div>
+                <div class="price-new">Rp 8.750.000</div>
+              </div>
+              <div class="price-disc">Hemat s/d Rp 1.250.000</div>
+            </div>
+          </div>
+          <div class="floating-badge floating-badge-1">
+            <span class="fb-icon">🏆</span>
+            <span>Tersertifikasi<br><strong>ISCP Internasional</strong></span>
+          </div>
+          <div class="floating-badge floating-badge-2">
+            <span class="fb-icon">⭐</span>
+            <span>Rating Google<br><strong>Bintang 5</strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROOF BAR ===== -->
+  <div id="proof-bar">
+    <div class="container">
+      <div class="proof-bar-inner">
+        <div class="proof-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          100+ Pasien Tertangani
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Rating Google ⭐ 5.0
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Tersertifikasi ISCP Internasional
+        </div>
+        <div class="proof-divider"></div>
+        <div class="proof-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Prosedur 15 Menit
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PROBLEM SECTION ===== -->
+  <section id="problem">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Kenali Masalahnya</div>
+        <h2 class="section-title">Wasir Lebih dari Sekadar Tidak Nyaman</h2>
+        <p class="section-subtitle">
+          Jutaan orang hidup dengan wasir dan memilih untuk "menahan" karena takut operasi.
+          Padahal, wasir yang tidak ditangani akan terus memburuk.
+        </p>
+      </div>
+      <div class="pain-grid">
+        <div class="pain-card fade-up">
+          <div class="pain-emoji">😰</div>
+          <div class="pain-title">Takut Operasi yang Menyakitkan</div>
+          <div class="pain-desc">Bayangan operasi konvensional dengan sayatan, jahitan, dan rasa sakit berhari-hari membuat banyak orang menunda tindakan.</div>
+        </div>
+        <div class="pain-card fade-up">
+          <div class="pain-emoji">💸</div>
+          <div class="pain-title">Khawatir Biaya Sangat Mahal</div>
+          <div class="pain-desc">Banyak yang mengira operasi wasir pasti merogoh kantong dalam. Padahal solusi laser justru lebih efisien dari sisi total biaya perawatan.</div>
+        </div>
+        <div class="pain-card fade-up">
+          <div class="pain-emoji">😟</div>
+          <div class="pain-title">Takut Komplikasi Pasca Operasi</div>
+          <div class="pain-desc">Rasa takut akan infeksi, pendarahan, atau pemulihan panjang yang mengganggu pekerjaan dan aktivitas sehari-hari.</div>
+        </div>
+        <div class="pain-card fade-up">
+          <div class="pain-emoji">🤷</div>
+          <div class="pain-title">Belum Tahu Ada Pilihan Lebih Baik</div>
+          <div class="pain-desc">Banyak pasien tidak tahu bahwa teknologi laser sudah tersedia di Cirebon — dengan dokter yang telah tersertifikasi internasional.</div>
+        </div>
+        <div class="pain-card fade-up">
+          <div class="pain-emoji">🔄</div>
+          <div class="pain-title">Obat & Salep Tidak Tuntas</div>
+          <div class="pain-desc">Obat hanya meredakan gejala, bukan menyelesaikan masalah. Wasir kembali kambuh dan membuat frustrasi.</div>
+        </div>
+        <div class="pain-card fade-up">
+          <div class="pain-emoji">📉</div>
+          <div class="pain-title">Kualitas Hidup Terganggu</div>
+          <div class="pain-desc">Sulit duduk, tidak nyaman bekerja, gangguan saat buang air besar — semua ini menurunkan produktivitas dan kualitas hidup secara signifikan.</div>
+        </div>
+      </div>
+
+      <div class="problem-cta fade-up">
+        <p>Semua ketakutan itu kini bisa dijawab dengan satu solusi:</p>
+        <span>Laser Hemorrhoidoplasty</span>
+        <p style="font-size:15px;color:var(--text-muted);font-weight:400;margin-top:8px">Prosedur modern, minim nyeri, sembuh cepat — tersedia di Cirebon.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLUTION SECTION ===== -->
+  <section id="solution">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Solusi Modern</div>
+        <h2 class="section-title">Mengapa Laser Hemorrhoidoplasty?</h2>
+        <p class="section-subtitle">Bukan operasi konvensional. Ini adalah standar terkini penanganan wasir yang digunakan di pusat medis internasional.</p>
+      </div>
+
+      <div class="solution-grid">
+        <div class="fade-up">
+          <div class="vs-header">
+            <span>Operasi Konvensional</span>
+            <span style="color:var(--text-muted)">VS</span>
+            <span>Laser Hemorrhoidoplasty</span>
+          </div>
+          <div class="vs-comparison">
+            <div class="vs-item">
+              <div class="vs-bad">Sayatan & jahitan</div>
+              <div class="vs-divider">→</div>
+              <div class="vs-good">Tanpa sayatan sama sekali</div>
+            </div>
+            <div class="vs-item">
+              <div class="vs-bad">Prosedur 1–2 jam</div>
+              <div class="vs-divider">→</div>
+              <div class="vs-good">Hanya 15 menit</div>
+            </div>
+            <div class="vs-item">
+              <div class="vs-bad">Rawat inap 3–7 hari</div>
+              <div class="vs-divider">→</div>
+              <div class="vs-good">Rawat inap 1 hari / bisa pulang</div>
+            </div>
+            <div class="vs-item">
+              <div class="vs-bad">Pemulihan 2–4 minggu</div>
+              <div class="vs-divider">→</div>
+              <div class="vs-good">Aktif kembali 2 hari</div>
+            </div>
+            <div class="vs-item">
+              <div class="vs-bad">Nyeri pasca operasi hebat</div>
+              <div class="vs-divider">→</div>
+              <div class="vs-good">Minim rasa tidak nyaman</div>
+            </div>
+            <div class="vs-item">
+              <div class="vs-bad">Risiko komplikasi lebih tinggi</div>
+              <div class="vs-divider">→</div>
+              <div class="vs-good">Presisi tinggi, risiko minimal</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="solution-info fade-up">
+          <div class="solution-point">
+            <div class="sp-icon">⚡</div>
+            <div>
+              <div class="sp-title">Teknologi Laser Presisi Tinggi</div>
+              <div class="sp-desc">Sinar laser bekerja langsung pada jaringan wasir dengan presisi tinggi — menyusutkan dan menutup pembuluh darah tanpa merusak jaringan sekitar.</div>
+            </div>
+          </div>
+          <div class="solution-point">
+            <div class="sp-icon">🏥</div>
+            <div>
+              <div class="sp-title">Paket Komprehensif End-to-End</div>
+              <div class="sp-desc">Dari konsultasi awal, edukasi via ebook, tindakan laser, hingga follow-up pemulihan — semua dalam satu paket terpadu.</div>
+            </div>
+          </div>
+          <div class="solution-point">
+            <div class="sp-icon">🎯</div>
+            <div>
+              <div class="sp-title">Tepat Sasaran, Pulih Cepat</div>
+              <div class="sp-desc">Pasien Grade I, II, dan III tanpa komplikasi dapat langsung pulang hari itu. Cepat kembali ke rutinitas kerja dan keluarga.</div>
+            </div>
+          </div>
+          <div class="solution-point">
+            <div class="sp-icon">🌍</div>
+            <div>
+              <div class="sp-title">Standar Internasional di Cirebon</div>
+              <div class="sp-desc">Ditangani dokter yang telah lulus sertifikasi ISCP internasional dan terlatih di India. Standar dunia, lokasi lokal.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section id="how-it-works">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Cara Kerja</div>
+        <h2 class="section-title">Perjalanan Anda Menuju Kesembuhan</h2>
+        <p class="section-subtitle">Dari kontak pertama hingga pulih total — prosesnya lebih mudah dari yang Anda bayangkan.</p>
+      </div>
+      <div class="steps-timeline fade-up">
+        <div class="step-item">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <div class="step-title">Konsultasi Gratis via WhatsApp</div>
+            <div class="step-desc">Ceritakan keluhan Anda kepada tim kami. Kami akan membantu menilai kondisi dan menjelaskan prosedur yang sesuai. Gratis, tanpa komitmen.</div>
+            <div class="step-tag">⏱ 10–15 menit</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <div class="step-title">Pemeriksaan & Rencana Tindakan</div>
+            <div class="step-desc">Datang ke rumah sakit untuk pemeriksaan langsung oleh dr. Wahyu. Anda mendapatkan diagnosis pasti dan rencana tindakan yang jelas.</div>
+            <div class="step-tag">📋 Konsultasi tatap muka</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <div class="step-title">Prosedur Laser — Hanya 15 Menit</div>
+            <div class="step-desc">Tindakan dilakukan di ruang operasi dengan anestesi. Prosedur selesai dalam 15 menit. Tanpa sayatan, tanpa jahitan, minim rasa tidak nyaman.</div>
+            <div class="step-tag">⚡ 15 menit selesai</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <div class="step-title">Pemulihan & Follow-Up</div>
+            <div class="step-desc">Dalam 2 hari Anda sudah bisa beraktivitas. Tim kami memantau pemulihan Anda hingga 6 minggu. Ebook panduan pemulihan juga Anda terima.</div>
+            <div class="step-tag">✅ Aktif dalam 2 hari</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DOCTOR SECTION ===== -->
+  <section id="doctor">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Dokter Anda</div>
+        <h2 class="section-title">Ditangani Langsung oleh Ahlinya</h2>
+      </div>
+      <div class="doctor-card fade-up">
+        <div>
+          <div class="doctor-avatar">👨‍⚕️</div>
+        </div>
+        <div>
+          <div class="doctor-name">dr. Wahyu Sholekhuddin</div>
+          <div class="doctor-title">Sp.B FICS FISCP — Spesialis Bedah</div>
+          <div class="credentials">
+            <div class="cred-item">
+              <div class="cred-icon">🏅</div>
+              Fellow of International College of Surgeons (FICS)
+            </div>
+            <div class="cred-item">
+              <div class="cred-icon">🌏</div>
+              Lulus Sertifikasi ISCP Internasional — Terlatih di India
+            </div>
+            <div class="cred-item">
+              <div class="cred-icon">🔬</div>
+              Spesialis Bedah Kolorektal & Laser Hemorrhoidoplasty
+            </div>
+            <div class="cred-item">
+              <div class="cred-icon">👥</div>
+              Menangani 100+ pasien wasir dengan hasil memuaskan
+            </div>
+            <div class="cred-item">
+              <div class="cred-icon">⭐</div>
+              Rating Google Bintang 5 dari pasien yang sudah ditangani
+            </div>
+          </div>
+          <a href="https://www.instagram.com/dr.wahyu_bedah"
+             class="instagram-link" target="_blank" rel="noopener">
+            📸 @dr.wahyu_bedah
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BEFORE / AFTER GALLERY ===== -->
+  <section id="before-after">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Bukti Nyata</div>
+        <h2 class="section-title">Hasil Before &amp; After Pasien Kami</h2>
+        <p class="section-subtitle">Dokumentasi klinis asli dari tindakan Laser Hemorrhoidoplasty oleh dr. Wahyu. Foto diambil langsung di ruang operasi.</p>
+      </div>
+
+      <!-- Medical disclaimer -->
+      <div class="ba-disclaimer fade-up">
+        <span class="ba-disclaimer-icon">⚕️</span>
+        <span><strong>Peringatan:</strong> Gambar berikut adalah foto klinis medis yang menampilkan kondisi sebelum dan sesudah prosedur. Gambar ini ditampilkan untuk tujuan edukasi medis.</span>
+        <button class="ba-reveal-btn" id="baRevealBtn" onclick="revealGallery()">Tampilkan Foto Klinis</button>
+      </div>
+
+      <!-- Gallery (hidden by default) -->
+      <div class="ba-gallery" id="baGallery" style="display:none">
+        <div class="ba-grid">
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-02.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 1" loading="lazy" />
+            <div class="ba-caption">Pasien 1 — Wasir Grade III · Langsung terlihat hasil pasca prosedur</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-03.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 2" loading="lazy" />
+            <div class="ba-caption">Pasien 2 — Tanpa sayatan, tanpa jahitan pasca laser</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-04.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 3" loading="lazy" />
+            <div class="ba-caption">Pasien 3 — Wasir Grade III · Hasil bersih pasca prosedur 15 menit</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-05.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 4" loading="lazy" />
+            <div class="ba-caption">Pasien 4 — Pemulihan bersih tanpa komplikasi</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-05.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 5" loading="lazy" />
+            <div class="ba-caption">Pasien 5 — Teknologi laser presisi tinggi</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-06.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 6" loading="lazy" />
+            <div class="ba-caption">Pasien 6 — Hasil konsisten di setiap kasus</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-07.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 7" loading="lazy" />
+            <div class="ba-caption">Pasien 7 — Minimal trauma jaringan</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-08.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 8" loading="lazy" />
+            <div class="ba-caption">Pasien 8 — Dokter berpengalaman, hasil optimal</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-09.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 9" loading="lazy" />
+            <div class="ba-caption">Pasien 9 — Prosedur aman, hasil dapat diandalkan</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-10.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 10" loading="lazy" />
+            <div class="ba-caption">Pasien 10 — Kesembuhan bersih, minim komplikasi</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-11.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 11" loading="lazy" />
+            <div class="ba-caption">Pasien 11 — Laser Hemorrhoidoplasty terbukti efektif</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-12.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 12" loading="lazy" />
+            <div class="ba-caption">Pasien 12 — Hasil konsisten dengan standar internasional</div>
+          </div>
+          <div class="ba-card fade-up">
+            <div class="ba-labels"><span class="ba-tag before">Sebelum</span><span class="ba-tag after">Sesudah</span></div>
+            <img src="images/ba-13.jpg" alt="Before After Laser Hemorrhoidoplasty Pasien 13" loading="lazy" />
+            <div class="ba-caption">Pasien 13 — Pulih total dalam waktu singkat</div>
+          </div>
+        </div>
+
+        <div class="ba-footer fade-up">
+          <p>✅ Semua foto adalah dokumentasi klinis asli dari tindakan di RS Cirebon</p>
+          <a href="https://wa.me/6282240230168?text=Saya%20sudah%20melihat%20bukti%20before%20after%20dan%20ingin%20konsultasi%20gratis"
+             class="btn btn-wa" target="_blank" rel="noopener" style="margin-top:16px;display:inline-flex">
+            <svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:white;flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Saya Mau Konsultasi Gratis
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Kata Mereka</div>
+        <h2 class="section-title">Pasien Kami Berkata Sendiri</h2>
+        <p class="section-subtitle">Bukan janji kami — ini pengalaman nyata pasien yang sudah merasakan manfaatnya.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card fade-up">
+          <div class="testi-quote">"</div>
+          <div class="testi-text">Saya sudah bertahun-tahun takut operasi. Tapi ternyata prosedur lasernya cepat banget, sekitar 15 menit. Besoknya saya sudah bisa jalan-jalan. Nyesal kenapa ga dari dulu!</div>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#0b7a6e,#0ea08f)">N</div>
+            <div>
+              <div class="testi-name">Ibu Neneng</div>
+              <div class="testi-condition">Wasir Grade III</div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card fade-up">
+          <div class="testi-quote">"</div>
+          <div class="testi-text">Awalnya takut soal nyeri dan biaya. Ternyata dr. Wahyu sangat sabar menjelaskan dan prosedurnya jauh lebih nyaman dari bayangan saya. Sekarang sudah sembuh total!</div>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#8b5cf6,#a78bfa)">F</div>
+            <div>
+              <div class="testi-name">Bu Fitri</div>
+              <div class="testi-condition">Wasir Grade II</div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card fade-up">
+          <div class="testi-quote">"</div>
+          <div class="testi-text">Sebagai pekerja lapangan, saya tidak bisa lama-lama istirahat. Dengan laser ini saya cuma 1 hari di RS, 2 hari kemudian sudah bisa kerja lagi. Luar biasa teknologinya.</div>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#f59e0b,#d97706)">A</div>
+            <div>
+              <div class="testi-name">Pak Ade</div>
+              <div class="testi-condition">Wasir Grade III</div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card fade-up">
+          <div class="testi-quote">"</div>
+          <div class="testi-text">Dokternya ramah dan profesional. Penjelasannya jelas sebelum tindakan jadi tidak ada yang perlu saya khawatirkan. Follow-up-nya juga rutin. Sangat direkomendasikan!</div>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#ef4444,#f97316)">S</div>
+            <div>
+              <div class="testi-name">Ibu Sofie</div>
+              <div class="testi-condition">Wasir Grade II</div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-video-note fade-up">
+        <p>🎥 Tonton video testimoni lengkap dari pasien kami di Instagram:</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:12px">
+          <a href="https://www.instagram.com/dr.wahyu_bedah" target="_blank" rel="noopener"
+             class="instagram-link">📸 @dr.wahyu_bedah</a>
+          <a href="https://www.instagram.com/rsmuhammadiyahcirebon" target="_blank" rel="noopener"
+             class="instagram-link">📸 @rsmuhammadiyahcirebon</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING SECTION ===== -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Investasi Kesehatan Anda</div>
+        <h2 class="section-title">Harga Transparan, Nilai Nyata</h2>
+        <p class="section-subtitle">Satu paket komprehensif — tidak ada biaya tersembunyi.</p>
+      </div>
+
+      <div class="pricing-wrapper fade-up">
+        <div class="pricing-card">
+          <div class="pricing-popular">⚡ Promo Aktif — Harga Terbaik</div>
+
+          <div class="pkg-name">Paket Lengkap</div>
+          <div class="pkg-title">Laser Hemorrhoidoplasty<br>All-Inclusive</div>
+
+          <div class="price-area">
+            <div class="price-cross">Normal Rp 9.000.000 – Rp 10.000.000</div>
+            <div class="price-main"><sup>Rp</sup>8.750.000</div>
+            <div class="price-save">💰 Hemat hingga Rp 1.250.000</div>
+          </div>
+
+          <div class="pkg-includes">
+            <div class="pkg-item">
+              <div class="tick"><svg viewBox="0 0 13 13"><polyline points="2,7 5,10 11,3"/></svg></div>
+              <span><strong>Konsultasi Gratis</strong> — sebelum tindakan, tanpa biaya tambahan</span>
+            </div>
+            <div class="pkg-item">
+              <div class="tick"><svg viewBox="0 0 13 13"><polyline points="2,7 5,10 11,3"/></svg></div>
+              <span><strong>Ebook Edukasi Wasir</strong> — panduan lengkap memahami kondisi & pemulihan</span>
+            </div>
+            <div class="pkg-item">
+              <div class="tick"><svg viewBox="0 0 13 13"><polyline points="2,7 5,10 11,3"/></svg></div>
+              <span><strong>Tindakan Laser Hemorrhoidoplasty</strong> — prosedur 15 menit oleh dokter spesialis</span>
+            </div>
+            <div class="pkg-item">
+              <div class="tick"><svg viewBox="0 0 13 13"><polyline points="2,7 5,10 11,3"/></svg></div>
+              <span><strong>Follow-Up Pemulihan</strong> — pemantauan hingga 6 minggu pasca tindakan</span>
+            </div>
+            <div class="pkg-item">
+              <div class="tick"><svg viewBox="0 0 13 13"><polyline points="2,7 5,10 11,3"/></svg></div>
+              <span><strong>Garansi Kepuasan</strong> — kami pastikan Anda puas dengan hasil tindakan</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/6282240230168?text=Halo%20dok%2C%20saya%20tertarik%20dengan%20paket%20Laser%20Hemorrhoidoplasty.%20Boleh%20saya%20tanya-tanya%20dulu%3F"
+             class="btn btn-wa btn-full btn-lg" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" style="width:22px;height:22px;fill:white;flex-shrink:0">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Pesan Sekarang — Chat via WhatsApp
+          </a>
+
+          <div class="pkg-guarantee">
+            <div class="guarantee-icon">🛡️</div>
+            <div class="guarantee-text">
+              <strong>Garansi Kepuasan & Follow-Up</strong>
+              <span>Kami berkomitmen mendampingi pemulihan Anda hingga tuntas.</span>
+            </div>
+          </div>
+
+          <div class="urgency-note">
+            ⚠️ Harga promo ini berlaku <span>terbatas</span>. Jangan tunda kesehatan Anda.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ SECTION ===== -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Pertanyaan Umum</div>
+        <h2 class="section-title">Pertanyaan yang Sering Ditanyakan</h2>
+        <p class="section-subtitle">Kami menjawab kekhawatiran Anda dengan jujur dan transparan.</p>
+      </div>
+      <div class="faq-list fade-up">
+        <div class="faq-item">
+          <div class="faq-question">
+            Apakah prosedur laser ini menyakitkan?
+            <div class="faq-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Prosedur dilakukan dengan anestesi (bius) sehingga Anda tidak merasakan sakit saat tindakan berlangsung. Pasca prosedur, ketidaknyamanan jauh lebih minimal dibanding operasi konvensional karena tidak ada sayatan. Kebanyakan pasien melaporkan bisa beraktivitas normal dalam 1–2 hari.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            Siapa saja yang bisa menjalani prosedur ini?
+            <div class="faq-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Laser Hemorrhoidoplasty cocok untuk pasien wasir Grade I, II, dan Grade III tanpa komplikasi — dari berbagai usia. Pasien Grade I dan II umumnya bisa langsung pulang hari itu. Grade III tanpa komplikasi juga dapat ditangani, tergantung penilaian dokter dan ketahanan individu.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            Berapa lama waktu pemulihan total?
+            <div class="faq-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Anda akan aktif kembali beraktivitas dalam 2 hari. Pemulihan lengkap jaringan berlangsung sekitar 6 minggu. Selama masa pemulihan ini, tim kami akan melakukan follow-up rutin untuk memastikan kondisi Anda optimal.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            Apakah ada risiko kambuh setelah prosedur laser?
+            <div class="faq-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Laser Hemorrhoidoplasty menangani sumber masalah langsung pada pembuluh darah yang menyebabkan wasir. Dengan perubahan gaya hidup yang tepat (pola makan, hidrasi, aktivitas fisik) yang kami sertakan dalam ebook panduan, risiko kambuh sangat rendah.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            Apakah harga Rp 8.750.000 sudah termasuk semuanya?
+            <div class="faq-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Paket ini mencakup konsultasi gratis, ebook edukasi, tindakan laser hemorrhoidoplasty, dan follow-up pemulihan. Biaya rawat inap (jika diperlukan) dan pemeriksaan laboratorium pra-operasi mungkin terpisah — tim kami akan menjelaskan detail ini saat konsultasi awal.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">
+            Bagaimana cara memulai? Apakah harus langsung ke RS?
+            <div class="faq-icon"><svg viewBox="0 0 14 14"><line x1="7" y1="2" x2="7" y2="12"/><line x1="2" y1="7" x2="12" y2="7"/></svg></div>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Mulai dari konsultasi gratis via WhatsApp. Ceritakan keluhan Anda, kami akan membantu menilai kondisi dan menentukan langkah selanjutnya. Tidak perlu langsung datang ke RS — kami akan jadwalkan sesuai kenyamanan Anda.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LOCATIONS SECTION ===== -->
+  <section id="locations">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-label">Lokasi Kami</div>
+        <h2 class="section-title">Tersedia di 3 Rumah Sakit di Cirebon</h2>
+        <p class="section-subtitle">Pilih lokasi yang paling nyaman dan mudah dijangkau untuk Anda.</p>
+      </div>
+      <div class="locations-grid fade-up">
+        <div class="location-card">
+          <div class="loc-icon">🏥</div>
+          <div class="loc-name">RS Muhammadiyah Cirebon</div>
+          <div class="loc-address">Cirebon, Jawa Barat</div>
+          <div class="loc-contact">
+            <span>📞 (0231) 833-88-77</span>
+            <span>📱 085315688833</span>
+          </div>
+          <a href="https://www.instagram.com/rsmuhammadiyahcrb" target="_blank" rel="noopener" class="loc-ig">
+            📸 @rsmuhammadiyahcrb
+          </a>
+        </div>
+        <div class="location-card">
+          <div class="loc-icon">🏥</div>
+          <div class="loc-name">RS Panti Abdi Dharma Cirebon</div>
+          <div class="loc-address">Cirebon, Jawa Barat</div>
+          <div class="loc-contact">
+            <span>📱 0821-1932-5004</span>
+          </div>
+          <a href="https://www.instagram.com/rspantiabdidharmacirebon" target="_blank" rel="noopener" class="loc-ig">
+            📸 @rspantiabdidharmacirebon
+          </a>
+        </div>
+        <div class="location-card">
+          <div class="loc-icon">🏥</div>
+          <div class="loc-name">RS Permata Cirebon</div>
+          <div class="loc-address">Cirebon, Jawa Barat</div>
+          <div class="loc-contact">
+            <span>📞 (0231) 833-88-77</span>
+          </div>
+          <a href="https://www.instagram.com/rspermatacirebon" target="_blank" rel="noopener" class="loc-ig">
+            📸 @rspermatacirebon
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section id="final-cta">
+    <div class="container">
+      <h2 class="final-cta-title">Sudah Cukup Bertahan dengan Wasir.<br>Waktunya Ambil Tindakan.</h2>
+      <p class="final-cta-sub">
+        Konsultasi gratis tersedia sekarang. Tanya apapun, tanpa tekanan.
+        Dokter spesialis kami siap membantu Anda menemukan solusi terbaik.
+      </p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/6282240230168?text=Halo%20dok%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20Laser%20Hemorrhoidoplasty%20di%20Hemowasir%20Cirebon"
+           class="btn btn-wa btn-lg" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" style="width:22px;height:22px;fill:white;flex-shrink:0">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Konsultasi Gratis Sekarang
+        </a>
+        <a href="tel:+6282240230168" class="btn btn-white btn-lg">
+          📞 Hubungi Marketing
+        </a>
+      </div>
+      <div class="cta-trust">
+        <div class="trust-item"><span class="trust-icon">✅</span> Konsultasi 100% Gratis</div>
+        <div class="trust-item"><span class="trust-icon">🛡️</span> Garansi Kepuasan</div>
+        <div class="trust-item"><span class="trust-icon">⭐</span> Rating Bintang 5</div>
+        <div class="trust-item"><span class="trust-icon">🌍</span> Sertifikasi Internasional</div>
+      </div>
+      <div class="contacts-bar">
+        <a href="https://wa.me/6282240230168" class="contact-chip" target="_blank" rel="noopener">
+          💬 0822-4023-0168 (Marketing)
+        </a>
+        <a href="https://wa.me/6282119325004" class="contact-chip" target="_blank" rel="noopener">
+          💬 0821-1932-5004 (Panti Abdi Dharma)
+        </a>
+        <a href="tel:023183388877" class="contact-chip">
+          📞 (0231) 833-88-77
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <p>
+        <strong>Hemowasir Cirebon</strong> — Laser Hemorrhoidoplasty oleh
+        <strong>dr. Wahyu Sholekhuddin Sp.B FICS FISCP</strong>
+      </p>
+      <p style="margin-top:8px">
+        RS Muhammadiyah · RS Panti Abdi Dharma · RS Permata — Cirebon, Jawa Barat
+      </p>
+      <p style="margin-top:8px">
+        <a href="https://www.instagram.com/dr.wahyu_bedah" target="_blank" rel="noopener">@dr.wahyu_bedah</a>
+        &nbsp;·&nbsp;
+        <a href="https://wa.me/6282240230168" target="_blank" rel="noopener">WhatsApp Marketing</a>
+      </p>
+      <p style="margin-top:16px;font-size:12px;opacity:0.5">
+        © 2025 Hemowasir Cirebon. Informasi di halaman ini bersifat edukatif dan bukan pengganti konsultasi medis profesional.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ===== STICKY WA BUTTON ===== -->
+  <a href="https://wa.me/6282240230168?text=Halo%20dok%2C%20saya%20ingin%20konsultasi%20gratis%20mengenai%20Laser%20Hemorrhoidoplasty"
+     class="wa-sticky" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span>Chat Konsultasi Gratis</span>
+  </a>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // Before/After gallery reveal
+    function revealGallery() {
+      const gallery = document.getElementById('baGallery');
+      const btn = document.getElementById('baRevealBtn');
+      gallery.style.display = 'block';
+      btn.textContent = '✓ Foto ditampilkan';
+      btn.disabled = true;
+      btn.style.opacity = '0.6';
+      // Trigger fade-up for newly visible elements
+      setTimeout(() => {
+        gallery.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
+      }, 100);
+      gallery.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // Sticky header shadow on scroll
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-question').forEach(q => {
+      q.addEventListener('click', () => {
+        const item = q.parentElement;
+        const answer = item.querySelector('.faq-answer');
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-answer').style.maxHeight = '0';
+        });
+
+        // Toggle current
+        if (!isOpen) {
+          item.classList.add('open');
+          answer.style.maxHeight = answer.scrollHeight + 40 + 'px';
+        }
+      });
+    });
+
+    // Scroll animations
+    const fadeElements = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, 80 * (Array.from(fadeElements).indexOf(entry.target) % 4));
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    fadeElements.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

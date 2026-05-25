@@ -1,0 +1,19 @@
+{
+  "name": "hemowasir-cirebon",
+  "version": "1.0.0",
+  "description": "Landing page Laser Hemorrhoidoplasty - Hemowasir Cirebon",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["hemowasir", "laser", "hemorrhoidoplasty", "cirebon"],
+  "author": "dr. Wahyu Sholekhuddin Sp.B FICS FISCP",
+  "license": "UNLICENSED"
+}
